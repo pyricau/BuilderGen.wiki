@@ -1,0 +1,1 @@
+This page describes how to configure a java project to use BuilderGen.
