@@ -82,6 +82,6 @@ Those interfaces allow you to manipulate builders in a generic way (for whatever
 
 ## More details
 
-Please have a look at the [@Buildable](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/api/Buildable.java), [@Build](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/api/Build.java) and [Builder](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/api/Builder.java) javadocs for more information.
+Please have a look at the [@Buildable](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/api/Buildable.java), [@Build](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/api/Build.java), [Builder](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/api/Builder.java) and [UncheckedBuilder](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/api/UncheckedBuilder.java) javadocs for more information.
 
 You may also have a look at [how it works](How it works). Or even start contributing by [creating issues](https://github.com/pyricau/BuilderGen/issues) as well as providing patches.
