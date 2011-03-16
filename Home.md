@@ -1,5 +1,7 @@
 Welcome to the BuilderGen wiki!
 
+If you have ideas to improve BuilderGen, or if you find bugs, please [post an issue](https://github.com/pyricau/BuilderGen/issues).
+
 # Using BuilderGen
 
 * First, [configure](Configure) your project to use BuilderGen.
