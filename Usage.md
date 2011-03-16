@@ -69,6 +69,13 @@ It allows you to manipulate builders in a generic way (for whatever crazy reason
 			}
 			return instances;
 		}
+		public <T> List<T> buildMultipleInstances(UncheckedBuilder<T> builder, int numberOfInstances) {
+			List<T> instances = new ArrayList<T>();
+			for (int i = 0; i < numberOfInstances; i++) {
+				instances.add(builder.build());
+			}
+			return instances;
+		}
 	}
 
 ## More details
