@@ -1,5 +1,8 @@
 This page describes how BuilderGen works internally.
 
+Now that you know how to [configure](Configure) and [use](Usage) BuilderGen, let's dig into the crude details.
+
+## Entry point
 BuilderGen uses APT to detect ```@Buildable``` annotations and generate source code at compile time. The code generation is done using CodeModel, which provides a programmatic API to create Java code.
 
 https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/resources/META-INF/services/javax.annotation.processing.Processor
@@ -8,8 +11,13 @@ https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/resources/
 
 https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/processing/BuilderGenProcessor.java
 
+
+# Validating the annotations
 https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/validation/BuildableValidator.java
 
+# Modelling the corresponding source code
 https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/modeling/ModelBuilder.java
+
+# Generating the final source code
 
 https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/generation/SourceGenerator.java
