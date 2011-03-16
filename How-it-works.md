@@ -1,0 +1,1 @@
+This page describes how BuilderGen works internally
