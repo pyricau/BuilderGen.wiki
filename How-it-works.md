@@ -11,13 +11,12 @@ https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/resources/
 
 https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/processing/BuilderGenProcessor.java
 
-
-# Validating the annotations
+## Validating the annotations
 https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/validation/BuildableValidator.java
 
-# Modelling the corresponding source code
+## Modelling the corresponding source code
 https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/modeling/ModelBuilder.java
 
-# Generating the final source code
+## Generating the final source code
 
 https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/generation/SourceGenerator.java
