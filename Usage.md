@@ -35,7 +35,7 @@ You could also instantiate PersonBuilder using its public constructor : ```Perso
 The ```@Buildable``` class should have at least one accessible constructor (public, protected, or default => not private).
 
 ## @Build
-If the class has multiple accessible constructors, you should annotate the one to use with @Build.
+If the class has multiple accessible constructors, you must annotate the one to use with @Build. An accessible constructor is any constructor that is not private.
 
 	@Buildable
 	public class Person {
