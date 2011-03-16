@@ -1,3 +1,4 @@
+# Usage
 This page describes how to use the BuilderGen API.
 
 Now that your project is [configured](Configure) to use BuilderGen, let's have fun with it! 
