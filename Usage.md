@@ -59,7 +59,7 @@ If the class has multiple accessible constructors, you should annotate the one t
 
 The generated builders implement the ```Builder<T>``` interface, which defines a ```T build()``` method.
 
-This allow you to manipulate multiple builders at the same time (for whatever crazy reason you might want to do this) :
+It allows you to manipulate multiple builders at the same time (for whatever crazy reason you might want to do this) :
 
 	public class BuilderInterfaceExample {
 		public <T> List<T> buildMultipleInstances(Builder<T> builder, int numberOfInstances) throws Exception {
