@@ -2,9 +2,9 @@ This page describes how to create a new BuilderGen release.
 
 The following commands should create a new release.
 
-    # Preparing release
+    # Preparing the release
     mvn release:prepare
-    # Performing release
+    # Performing the release
     mvn release:perform
     # Committing artifacts to the Github hosted Maven repository
     git add *
