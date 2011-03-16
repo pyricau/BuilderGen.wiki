@@ -1,6 +1,6 @@
-
 This page describes how to use the BuilderGen API.
 
+## Intro
 Now that your project is [configured](Configure) to use BuilderGen, let's have fun with it! 
 
 The API is quite simple :
@@ -9,7 +9,6 @@ The API is quite simple :
 * A builder is automatically created for this class.
 
 ## More details
-
 Suppose you have a Person class, that you annotate with ```@Buildable```:
 
 	@Buildable
@@ -35,6 +34,7 @@ You could also instantiate PersonBuilder using its public constructor : ```Perso
 
 The ```@Buildable``` class should have at least one accessible constructor (public, protected, or default => not private).
 
+## @Build
 If the class has multiple accessible constructors, you should annotate the one to use with @Build.
 
 	@Buildable
@@ -55,4 +55,18 @@ If the class has multiple accessible constructors, you should annotate the one t
 	    }
 	    // [...]
 	}
+## ```Builder``` interface
 
+The generated builders implement the ```Builder<T>``` interface, which defines a ```T build()``` method.
+
+This allow you to manipulate multiple builders at the same time (for whatever crazy reason you might want to do this) :
+
+	public class BuilderInterfaceExample {
+		public <T> List<T> buildMultipleInstances(Builder<T> builder, int numberOfInstances) throws Exception {
+			List<T> instances = new ArrayList<T>();
+			for (int i = 0; i < numberOfInstances; i++) {
+				instances.add(builder.build());
+			}
+			return instances;
+		}
+	}
