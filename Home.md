@@ -4,7 +4,7 @@ If you have ideas to improve BuilderGen, or if you find bugs, please [post an is
 
 # Using BuilderGen
 
-* First, [configure](Configure) your project to use BuilderGen.
+* First, [configure](wiki/Configure) your project to use BuilderGen.
 * Then, learn [how to use it](Usage).
 
 # Internals
