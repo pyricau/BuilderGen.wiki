@@ -59,7 +59,7 @@ If the class has multiple accessible constructors, you should annotate the one t
 
 All generated builders implement the ```Builder<T>``` interface, which defines a ```T build() throws Exception``` method.
 
-When the ```@Buildable``` classes declares a constructor that does not throw any checked exception, the generated builder implements the ```UncheckedBuilder<T>``` interface, which extends ```Builder<T>``` but defines a ```T build()``` method (ie, does not throw any checked exception).
+If a ```@Buildable``` class declares a constructor that does not throw any checked exception, the generated builder implements the ```UncheckedBuilder<T>``` interface, which extends ```Builder<T>``` but defines a ```T build()``` method (ie, does not throw any checked exception).
 
 Those interfaces allow you to manipulate builders in a generic way (for whatever crazy reason you might want to do this) :
 
