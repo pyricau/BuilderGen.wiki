@@ -39,7 +39,6 @@ If the class has multiple accessible constructors, you should annotate the one t
 
 	@Buildable
 	public class Person {
-	
 	    private final int age;
 	    private final String name;
 	    
@@ -55,6 +54,35 @@ If the class has multiple accessible constructors, you should annotate the one t
 	    }
 	    // [...]
 	}
+## @Mandatory
+If you want to enforce some constructor parameters so that the user won't forget to provide them to the builder, you should use the ```@Mandatory``` annotation on those parameters. This will add the parameter as a constructor parameter to the builder. Thus, the builder cannot be created without providing such mandatory parameters.
+
+Notice that you can still change the mandatory fields, they are not final and you may call their setter methods.
+
+Let's add some mandatory parameters to the ```Person``` class:
+
+	@Buildable
+	public class Person {
+		private final int age;
+		private final String name;
+		private final String address;
+	
+		Person(@Mandatory String name, @Mandatory int age, String address) {
+			this.name = name;
+			this.age = age;
+			this.address = address;
+		}
+	    // [...]
+	}
+
+The builder ```create()``` method now needs those parameters:
+	PersonBuilder builder = PersonBuilder.create("John Smith", 42);
+	builder.name("Joe Bar");
+	Person joe = builder.build();
+
+You can also use the constructor:
+	PersonBuilder builder = new PersonBuilder("John Smith", 42);
+
 ## The Builder interface
 
 All generated builders implement the ```Builder<T>``` interface, which defines a ```T build() throws Exception``` method.
