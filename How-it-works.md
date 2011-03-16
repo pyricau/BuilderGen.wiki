@@ -1,6 +1,6 @@
 This page describes how BuilderGen works internally.
 
-BuilderGen uses APT to detect annotations and generate source code at compile time. The code generation is done using CodeModel, which provides a programmatic API to create Java code.
+BuilderGen uses APT to detect ```@Buildable``` annotations and generate source code at compile time. The code generation is done using CodeModel, which provides a programmatic API to create Java code.
 
 https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/resources/META-INF/services/javax.annotation.processing.Processor
 
