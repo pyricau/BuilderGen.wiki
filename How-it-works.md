@@ -19,5 +19,5 @@ The [ModelBuilder](https://github.com/pyricau/BuilderGen/blob/master/buildergen/
 
 ## Generating the final source code
 
-Last but not least, the [SourceGenerator](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/generation/SourceGenerator.java) generates the sources code using [CodeModel](http://codemodel.java.net/) to the right place (provided by [APT](http://download.oracle.com/javase/6/docs/technotes/guides/apt/index.html)).
+Last but not least, the [SourceGenerator](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/generation/SourceGenerator.java) generates the sources code using [CodeModel](http://codemodel.java.net/). The code location is provided by [APT](http://download.oracle.com/javase/6/docs/technotes/guides/apt/index.html)).
 
