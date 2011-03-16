@@ -5,7 +5,9 @@ Now that you know how to [configure](Configure) and [use](Usage) BuilderGen, let
 ## Entry point
 BuilderGen uses APT to detect ```@Buildable``` annotations and generate source code at compile time. The code generation is done using CodeModel, which provides a programmatic API to create Java code.
 
-The [META-INF/services/javax.annotation.processing.Processor](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/resources/META-INF/services/javax.annotation.processing.Processor) file defines which class should be used for processing annotations : [BuilderGenProcessor](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/processing/BuilderGenProcessor.java).
+The [META-INF/services/javax.annotation.processing.Processor](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/resources/META-INF/services/javax.annotation.processing.Processor) file defines which class should be used for processing annotations: [BuilderGenProcessor](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/processing/BuilderGenProcessor.java).
+
+The [BuilderGenProcessor](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/processing/BuilderGenProcessor.java) processes annotations in three main steps : validation, modelling, source code generation.
 
 ## Validating the annotations
 https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/validation/BuildableValidator.java
