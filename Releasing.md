@@ -1,6 +1,6 @@
-This page describes how to create a new BuilderGen release
+This page describes how to create a new BuilderGen release.
 
-The following commands should create a new release
+The following commands should create a new release.
 
     # Preparing release
     mvn release:prepare
