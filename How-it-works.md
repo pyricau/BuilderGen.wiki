@@ -7,10 +7,12 @@ BuilderGen uses APT to detect ```@Buildable``` annotations and generate source c
 
 The [META-INF/services/javax.annotation.processing.Processor](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/resources/META-INF/services/javax.annotation.processing.Processor) file defines which class should be used for processing annotations: [BuilderGenProcessor](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/processing/BuilderGenProcessor.java).
 
-The [BuilderGenProcessor](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/processing/BuilderGenProcessor.java) processes annotations in three main steps : validation, modelling, source code generation.
+The [BuilderGenProcessor](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/processing/BuilderGenProcessor.java) processes ```@Buildable``` annotated classes in three main steps : validation, modelling, source code generation.
 
 ## Validating the annotations
-https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/validation/BuildableValidator.java
+
+The [BuildableValidator](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/validation/BuildableValidator.java) validates each annotated class one at a time. If a ```@Buildable``` annotated class is not valid, a compilation error is added to the related element.
+
 
 ## Modelling the corresponding source code
 https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/modeling/ModelBuilder.java
