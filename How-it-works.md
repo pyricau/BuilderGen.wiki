@@ -11,11 +11,11 @@ The [BuilderGenProcessor](https://github.com/pyricau/BuilderGen/blob/master/buil
 
 ## Validating the annotations
 
-The [BuildableValidator](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/validation/BuildableValidator.java) validates each annotated class one at a time. If a ```@Buildable``` annotated class is not valid, a compilation error is added to the related element (e.g. ```processingEnv.getMessager().printMessage(Kind.ERROR, "an error !", element)```).
+The [BuildableValidator](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/validation/BuildableValidator.java) validates each annotated class one at a time. If a ```@Buildable``` annotated class is not valid, a compilation error is added to the related element (e.g ```processingEnv.getMessager().printMessage(Kind.ERROR, "an error !", element)```).
 
 
 ## Modelling the corresponding source code
-https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/modeling/ModelBuilder.java
+The [ModelBuilder](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/modeling/ModelBuilder.java) processes all validated annotated classes. It creates a ```JCodeModel``` and uses the CodeModel API to create the needed code (
 
 ## Generating the final source code
 
