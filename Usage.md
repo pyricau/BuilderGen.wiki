@@ -8,7 +8,7 @@ The API is quite simple :
 * Add ```@Buildable``` to any class you wish.
 * A builder is automatically created for this class.
 
-## More details
+## Getting into details
 Suppose you have a Person class, that you annotate with ```@Buildable```:
 
 	@Buildable
@@ -55,7 +55,7 @@ If the class has multiple accessible constructors, you should annotate the one t
 	    }
 	    // [...]
 	}
-## The ```Builder``` interface
+## The Builder interface
 
 The generated builders implement the ```Builder<T>``` interface, which defines a ```T build()``` method.
 
@@ -70,3 +70,7 @@ It allows you to manipulate builders in a generic way (for whatever crazy reason
 			return instances;
 		}
 	}
+
+## More details
+
+Please have a look at the [@Buildable](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/api/Buildable.java), [@Build](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/api/Build.java) and [Builder](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/api/Builder.java) javadocs for more information.
