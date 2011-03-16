@@ -55,7 +55,7 @@ If the class has multiple accessible constructors, you should annotate the one t
 	    }
 	    // [...]
 	}
-## ```Builder``` interface
+## The ```Builder``` interface
 
 The generated builders implement the ```Builder<T>``` interface, which defines a ```T build()``` method.
 
