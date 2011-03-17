@@ -5,14 +5,14 @@ Not much documentation yet, please have a look at the [working example](tree/mas
 You will need one of the following repositories in your Maven project:
 
 	<repositories>
-	    <repository>
-		<id>buildergen-releases</id>
-		<url>https://github.com/pyricau/BuilderGen/raw/master/releases</url>
-	    </repository>
-	    <repository>
-		<id>buildergen-snapshots</id>
-		<url>https://github.com/pyricau/BuilderGen/raw/master/snapshots</url>
-	    </repository>
+		<repository>
+			<id>buildergen-releases</id>
+			<url>https://github.com/pyricau/BuilderGen/raw/master/releases</url>
+		</repository>
+		<repository>
+			<id>buildergen-snapshots</id>
+			<url>https://github.com/pyricau/BuilderGen/raw/master/snapshots</url>
+		</repository>
 	</repositories>
 
 As well as the following dependencies (replace X.X.X with the version you want to use) :
