@@ -15,7 +15,7 @@ The [BuildableValidator](https://github.com/pyricau/BuilderGen/blob/master/build
 
 
 ## Modelling the corresponding source code
-The [ModelBuilder](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/modeling/ModelBuilder.java) processes all validated annotated classes. It creates a [JCodeModel](http://codemodel.java.net/nonav/apidocs/com/sun/codemodel/JCodeModel.html) and uses the [CodeModel](http://codemodel.java.net/) API to generate the needed code tree (e.g. ```new JCodeModel()._class("com.foo.bar.SomeClass")```.
+The [ModelBuilder](https://github.com/pyricau/BuilderGen/blob/master/buildergen/src/main/java/info/piwai/buildergen/modeling/ModelBuilder.java) processes all validated annotated classes, one at a time. It works with a [JCodeModel](http://codemodel.java.net/nonav/apidocs/com/sun/codemodel/JCodeModel.html) and uses the [CodeModel](http://codemodel.java.net/) API to generate the needed code tree (e.g. ```new JCodeModel()._class("com.foo.bar.SomeClass")```.
 
 ## Generating the final source code
 
