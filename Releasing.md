@@ -1,17 +1,26 @@
 This page describes how to create a new BuilderGen release.
 
-The following commands should create a new release.
-
-    # Preparing the release
+Use the following commands to create a new stable release :
+    # cd to the project directory
+    cd BuilderGen
+    # Prepare the release
     mvn release:prepare
-    # Performing the release
+    # Perform the release
     mvn release:perform
-    # Committing artifacts to the Github hosted Maven repository
-    git add *
-    git commit -m "Pushing artifacts for new release"
+    # Commit artifacts to the Github hosted Maven repository
+    git add .
+    git commit -m "Pushing artifacts for stable release"
     git push
 
-This workflow does not work yet, since the release:perform checkouts the whole git repository and cannot find a pom.xml at the root. The solution will either be to add a parent pom (which could be nice, because it would link the example versions to the project version), to have the Maven project at the root (ugly!), or to find a way to configure the maven release plugin to checkout only a part of the repository.
+Use the following commands to create a new snapshot release :
+    # cd to the project directory
+    cd BuilderGen
+    # Build and deploy the snapshot
+    mvn clean deploy -P deploy-snapshot
+    # Commit artifacts to the Github hosted Maven repository
+    git add .
+    git commit -m "Pushing artifacts for snapshot release"
+    git push
 
 The deployment of the Maven artifacts to Github is based on [this article](http://cemerick.com/2010/08/24/hosting-maven-repos-on-github/).
 
