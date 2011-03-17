@@ -16,7 +16,6 @@ You will need one of the following repositories in your Maven project:
 	</repositories>
 
 As well as the following dependencies (replace X.X.X with the version you want to use) :
-
 	<dependency>
 		<groupId>info.piwai.buildergen</groupId>
 		<artifactId>buildergen</artifactId>
@@ -28,5 +27,7 @@ As well as the following dependencies (replace X.X.X with the version you want t
 		<artifactId>buildergen-api</artifactId>
 		<version>X.X.X</version>
 	</dependency>
+The current **stable** release is **0.2**, and the current **snapshot** release is **1.0-SNAPSHOT**.
+
 
 Once your project is configured, learn how to [use BuilderGen](Usage).
