@@ -1,6 +1,7 @@
 This page describes how to create a new BuilderGen release.
 
 Use the following commands to create a new stable release :
+
     # cd to the project directory
     cd BuilderGen
     # Prepare the release
