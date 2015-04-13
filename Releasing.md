@@ -14,6 +14,7 @@ Use the following commands to create a new stable release :
     git push
 
 Use the following commands to create a new snapshot release :
+
     # cd to the project directory
     cd BuilderGen
     # Build and deploy the snapshot
